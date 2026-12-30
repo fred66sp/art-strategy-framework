@@ -1,0 +1,4 @@
+# Instalación y datos locales del tablero
+/.tasks-ai/bin/
+/.tasks-ai/tasks.db
+/.tasks-ai/tasks.db-*
