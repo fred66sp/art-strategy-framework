@@ -2,3 +2,6 @@
 /.tasks-ai/bin/
 /.tasks-ai/tasks.db
 /.tasks-ai/tasks.db-*
+
+# Estado local de herramientas de IA
+.run/

@@ -9,4 +9,5 @@ Repositorio de coordinación de **El arte de la estrategia**, una colección de 
 | Comprobar qué debe cumplir un juego | [Estándar de los juegos](docs/game-standard.md) |
 | Consultar un hito o preparar una contribución | [Guía de contribución](CONTRIBUTING.md) |
 | Trabajar como agente | [Instrucciones para agentes](AGENTS.md) |
+| Catálogo enlazable para agentes | [`llms.txt`](llms.txt) |
 | Consultar los cambios del framework | [Registro de cambios](CHANGELOG.md) |

@@ -1,0 +1,20 @@
+# art-strategy-framework
+
+> Repositorio de coordinación de **El arte de la estrategia**, una colección de juegos de tablero de autor. Define qué corresponde al framework y qué a cada juego, el estándar que deben cumplir los juegos y el reparto de hitos y evidencias. Cada fuente canónica vive en su fichero; este fichero solo enlaza y no duplica descripciones.
+
+## Documentación
+
+- [README del framework](README.md)
+- [PRD de la colección](docs/PRD.md)
+- [Arquitectura de coordinación](docs/architecture.md)
+- [Estándar de los juegos](docs/game-standard.md)
+- [Evidencia de aceptación de asf-1](docs/acceptance/asf-1.md)
+- [Decisiones de arquitectura](docs/decisions/README.md)
+- [Política Git y contribución](CONTRIBUTING.md)
+- [Registro de cambios](CHANGELOG.md)
+- [Mapa del repositorio para agentes](AGENTS.md)
+
+## Tablero y memoria
+
+- [`.tasks-ai/AGENTS.md`](.tasks-ai/AGENTS.md) — trabajo del repositorio: crear, mover, bloquear y cerrar tareas
+- [`.tasks-ai/CONTRATO_ETIQUETAS.md`](.tasks-ai/CONTRATO_ETIQUETAS.md) — tipos y catálogo de etiquetas
