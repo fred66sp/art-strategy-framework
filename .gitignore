@@ -4,4 +4,13 @@
 /.tasks-ai/tasks.db-*
 
 # Estado local de herramientas de IA
+.agent-memory/
+.atl/
+.codegraph/
+.explanations/
+.impeccable/
+.opencode/*
+!.opencode/commands/
+.pi/subagents.json
+.playwright-cli/
 .run/
